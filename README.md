@@ -1,37 +1,90 @@
+
 Hi, I'm Moutaz 👋
 
-Senior Backend Engineer | System Design | FinTech | Forward Deployed Engineer
+Senior Backend Engineer | System Design | FinTech | Forward Deployed Engineering
 
-I build scalable backend systems and business-driven software solutions, with a strong focus on system architecture, performance optimization, integrations, and solving complex operational problems.
+I’m a Software Engineer with 6+ years of experience building, scaling, and maintaining backend systems and business-critical applications.
 
-With 6+ years of experience, I've worked on payment platforms, financial systems, enterprise applications, and full-stack products.
+I specialize in turning complex business requirements into reliable software solutions, designing scalable architectures, optimizing performance, and integrating systems across different platforms.
 
-🚀 What I Do
+I enjoy working at the intersection of engineering and business — understanding real-world problems, designing practical solutions, and taking them from idea to production.
 
-- Backend Engineering: Node.js, TypeScript, Express.js
-- System Design: Scalable architectures, distributed systems, event-driven solutions
-- Databases: PostgreSQL, Oracle, Redis
-- Frontend: React, Next.js
-- Infrastructure: Docker, CI/CD, Cloudflare
-- Integrations: REST APIs, payment systems, third-party services
-- AI Engineering: AI-powered applications and LLM integrations
+---
 
-💼 Engineering Highlights
+🚀 Engineering Highlights
 
-- Worked on payment platforms processing hundreds of thousands of transactions daily.
-- Built and maintained enterprise financial and reporting systems.
-- Designed backend solutions for high-volume data processing.
-- Developed business platforms from scratch and integrated multiple external services.
-- Led engineering teams and collaborated directly with business stakeholders.
+- Contributed to payment platforms processing hundreds of thousands of transactions daily.
+- Worked on financial systems handling high-volume transaction processing and accounting operations.
+- Designed and optimized data processing and reporting workflows across large-scale databases.
+- Improved reporting performance from hours or days to milliseconds through database and query optimization.
+- Built business management platforms from scratch, integrating multiple third-party services and APIs.
+- Led engineering teams, coordinated delivery, and collaborated directly with business stakeholders.
 
-🎯 Current Focus
+🛠️ Technical Skills
 
-- AI Engineering & Forward Deployed Engineering
+Backend Engineering
+
+- Node.js, TypeScript, JavaScript
+- Express.js, REST APIs
+- Authentication & Authorization
+- Event-Driven Architecture
+- Distributed Systems
+
+Databases & Data
+
+- PostgreSQL
+- Oracle Database
+- Redis
+- Database Design & Optimization
+- Query Performance Tuning
+
+Frontend Engineering
+
+- React.js
+- Next.js
+- HTML, CSS
+
+Cloud & Infrastructure
+
+- Cloudflare Workers
+- Cloudflare D1 & R2
+- API Integrations
+- Application Deployment
+
+Engineering Practices
+
+- System Design
+- Clean Architecture
+- Performance Optimization
+- Troubleshooting
+- Technical Leadership
+- Agile Development
+
+🏗️ What I Focus On
+
+- Building scalable and maintainable backend systems.
+- Designing reliable financial and transaction-processing solutions.
+- Solving complex operational and business challenges.
+- Integrating existing systems and modernizing legacy applications.
+- Building AI-powered business solutions and exploring LLM-based applications.
+
+🎯 Current Learning & Interests
+
+- Forward Deployed Engineering (FDE)
+- AI Engineering & LLM Applications
+- Retrieval-Augmented Generation (RAG)
 - Advanced System Design
-- Distributed Systems & Cloud Architecture
+- Cloud Architecture & Distributed Systems
 
-📫 Connect With Me
+🤝 Let's Connect
 
-- LinkedIn: https://www.linkedin.com/in/moutazmohamed6
+I'm always open to discussing engineering challenges, business-driven software solutions, and interesting opportunities.
+
+LinkedIn: https://www.linkedin.com/in/moutazmohamed6
 - Email: moutazmohamed6@gmail.com
 - Phone+201001274545
+- GitHub: "@moutazmohamed6666" (https://github.com/moutazmohamed6666)
+
+---
+
+Building software that solves real problems.
