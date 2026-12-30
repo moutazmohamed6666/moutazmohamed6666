@@ -82,7 +82,6 @@ I'm always open to discussing engineering challenges, business-driven software s
 
 LinkedIn: https://www.linkedin.com/in/moutazmohamed6
 - Email: moutazmohamed6@gmail.com
-- Phone+201001274545
 - GitHub: "@moutazmohamed6666" (https://github.com/moutazmohamed6666)
 
 ---
