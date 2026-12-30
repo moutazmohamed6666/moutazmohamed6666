@@ -1,6 +1,6 @@
 Hi, I'm Moutaz 👋
 
-Senior Backend Engineer | System Design | FinTech | FDE 
+Senior Backend Engineer | System Design | FinTech | Forward Deployed Engineer
 
 I build scalable backend systems and business-driven software solutions, with a strong focus on system architecture, performance optimization, integrations, and solving complex operational problems.
 
